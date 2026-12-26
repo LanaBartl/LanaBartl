@@ -51,10 +51,6 @@ Sou uma pessoa curiosa, gosto de aprender, questionar e entender como as coisas 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LanaBartl&show_icons=true&theme=radical&hide_border=true&include_all_commits=true">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LanaBartl&layout=compact&theme=radical&hide_border=true">
-
 <br>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=LanaBartl&theme=radical&hide_border=true">
