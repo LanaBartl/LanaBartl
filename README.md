@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Banner Lana Bartl - Arquitetura de Dados">
+<img src="./Banner.png" width="100%" alt="Banner Lana Bartl - Arquitetura de Dados">
 
 <br>
 
